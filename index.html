@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>(주)탑항공 | 기업 출장 · 맞춤 항공권 · 글로벌 투어 전문 여행사</title>
+  <meta name="description" content="2012년 설립 종합여행업 정식 등록 (주)탑항공(TOP TRAVEL INC.). 법인·단체 해외출장, 인센티브 연수, 맞춤 항공권·호텔 발권, 서울 전통 민화 그리기 문화체험 안내." />
+  <meta name="keywords" content="탑항공, 탑항공여행사, TOP TRAVEL, 기업출장, 법인출장, 단체항공권, 인센티브투어, 맞춤항공권, 브랜드투어, 민화체험" />
+  <link rel="canonical" href="https://www.toptour.kr/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="(주)탑항공 TOP TRAVEL INC." />
+  <meta property="og:title" content="(주)탑항공 | 기업 출장 · 맞춤 항공권 · 글로벌 투어 전문 여행사" />
+  <meta property="og:description" content="전담 매니저 1:1 케어로 완성하는 법인·단체 해외출장, 맞춤 항공권·호텔 수배 및 인바운드 문화체험 파트너 (대표전화 1599-0122)" />
+  <meta property="og:url" content="https://www.toptour.kr/" />
+  <meta property="og:image" content="https://www.toptour.kr/assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-badge">공식 안내</span>
+        <span>평일 09:00 ~ 17:00 전담 매니저 1:1 맞춤 발권 · 출장 상담 운영 (주말·공휴일 휴무)</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:1599-0122" class="topbar-link">대표전화 <strong>1599-0122</strong></a>
+        <span class="divider" aria-hidden="true">|</span>
+        <a href="tel:02-737-4777" class="topbar-link">직통 <strong>02-737-4777</strong></a>
+        <span class="divider" aria-hidden="true">|</span>
+        <a href="mailto:admin@topusatour.com" class="topbar-link">admin@topusatour.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="(주)탑항공 홈으로 이동">
+        <img src="assets/logo.png" alt="(주)탑항공 TOP Airline 로고" width="168" height="57" />
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#services">사업영역</a>
+        <a href="#channels">투어·호텔 바로가기</a>
+        <a href="#inbound">한국문화체험</a>
+        <a href="#about">회사소개</a>
+        <a href="#policy">변경·환불 안내</a>
+        <a href="#contact">견적·발권 문의</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:1599-0122" class="btn btn-outline-sm">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>1599-0122</span>
+        </a>
+        <a href="#contact" class="btn btn-primary-sm">맞춤 견적 요청</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="모바일 메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#services" class="mobile-nav-link">사업영역</a>
+        <a href="#channels" class="mobile-nav-link">투어·호텔 바로가기</a>
+        <a href="#inbound" class="mobile-nav-link">한국문화체험 (Inbound)</a>
+        <a href="#about" class="mobile-nav-link">회사소개</a>
+        <a href="#policy" class="mobile-nav-link">변경·환불 안내</a>
+        <a href="#contact" class="mobile-nav-link">견적·발권 문의</a>
+        <div class="mobile-drawer-cta">
+          <a href="tel:1599-0122" class="btn btn-primary full-width">대표전화 1599-0122 연결</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot"></span>
+            <span>SINCE 2012 · 종합여행업 정식 등록 (제 2016-000056호)</span>
+          </div>
+          <h1 class="hero-title">
+            기업 출장부터 맞춤 항공·투어까지,<br />
+            <span class="text-accent">신뢰로 완성하는 여행 파트너</span>
+          </h1>
+          <p class="hero-desc">
+            <strong>(주)탑항공</strong>은 법인·기관 해외출장, 인센티브 연수, 다구간·프리미엄 항공권 및 글로벌 호텔 수배를 전담 매니저 1:1 밀착 케어로 제공하는 종합여행사입니다.
+          </p>
+
+          <div class="booking-notice-box" role="note">
+            <div class="notice-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            </div>
+            <div class="notice-text">
+              <strong>맞춤형 유선·이메일 발권 서비스 안내</strong>
+              <p>정확한 여정 설계와 항공사 규정 안내를 위해 온라인 자동 결제 대신 <strong>전담 매니저 직접 상담(1599-0122 / 02-737-4777)</strong> 및 맞춤 견적을 통해 발권을 진행합니다.</p>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <span>맞춤 항공·출장 견적 문의</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="tel:1599-0122" class="btn btn-secondary btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>전화 상담 1599-0122</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="assets/hero.jpg" alt="국제공항 라운지와 출국 항공기 전경" width="1280" height="720" fetchpriority="high" />
+            <div class="hero-floating-card">
+              <div class="floating-header">
+                <span class="status-indicator"></span>
+                <span>전담 발권·출장 데스크</span>
+              </div>
+              <div class="floating-phones">
+                <div>
+                  <span class="label">대표번호</span>
+                  <a href="tel:1599-0122">1599-0122</a>
+                </div>
+                <div>
+                  <span class="label">직통상담</span>
+                  <a href="tel:02-737-4777">02-737-4777</a>
+                </div>
+              </div>
+              <p class="floating-hours">평일(월–금) 09:00 ~ 17:00 · 점심 및 주말/공휴일 제외</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Metrics Strip -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <span class="metric-value">2012. 07</span>
+            <span class="metric-label">법인 설립 및 종합여행업 운영</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">1 : 1 전담제</span>
+            <span class="metric-label">기업·단체 고정 담당자 배정</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5,000만 원</span>
+            <span class="metric-label">한국여행업협회 영업보증보험 가입</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">One-Stop</span>
+            <span class="metric-label">항공 · 호텔 · 현지투어 · 정산 증빙</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Business Areas -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">BUSINESS AREA</span>
+          <h2 class="section-title">분야별 전문가가 설계하는 맞춤형 여행 솔루션</h2>
+          <p class="section-subtitle">
+            복잡한 다구간 비즈니스 출장부터 기관·기업 연수, 개인 맞춤 항공·호텔까지 불필요한 중간 마진을 줄이고 투명하고 신속하게 수배합니다.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M12 12v4M2 12h20"/></svg>
+            </div>
+            <span class="service-num">01 · CORPORATE &amp; MICE</span>
+            <h3>법인·단체 해외출장 및 인센티브 연수</h3>
+            <p>기업, 대학, 병원, 공공기관의 해외 박람회 참관, 세미나, 임직원 포상휴가 및 맞춤형 연수 프로그램을 전담 기획합니다.</p>
+            <ul class="check-list">
+              <li>등록 거래처별 1:1 고정 담당자 배정 및 이력 관리</li>
+              <li>예산·일정에 맞춘 항공·호텔·전용차량 원스톱 수배</li>
+              <li>법인 정산용 인보이스(국·영문) 및 증빙서류 신속 지원</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+            </div>
+            <span class="service-num">02 · CUSTOM FLIGHT TICKETING</span>
+            <h3>전 세계 맞춤 항공권 발권 대행</h3>
+            <p>단순 자동검색으로 찾기 까다로운 다구간 여정, 비즈니스·프리미엄석, 항공사 결합 운임 및 단체 좌석을 최적 조건으로 발권합니다.</p>
+            <ul class="check-list">
+              <li>대한항공·아시아나·외항사·프리미엄 LCC 실시간 좌석 수배</li>
+              <li>발권 전 변경·환불·수하물 규정 명확 안내</li>
+              <li>항공 스케줄 변동 시 사전 확인 및 신속한 여정 케어</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9h.01M9 13h.01M9 17h.01"/></svg>
+            </div>
+            <span class="service-num">03 · HOTEL &amp; LAND ARRANGEMENT</span>
+            <h3>글로벌 호텔 바우처 &amp; 현지 투어 수배</h3>
+            <p>전 세계 주요 비즈니스 도시의 검증된 호텔 예약부터 공항 미팅·픽업, 현지 가이드 투어, 특수 목적(골프·다이빙 등) 일정을 연결합니다.</p>
+            <ul class="check-list">
+              <li>현지 직영·검증 랜드사 직접 계약으로 거품 없는 견적</li>
+              <li>확정 바우처 및 현지 긴급 연락망·체크인 지침 제공</li>
+              <li>자유여행객을 위한 도착도시 1일투어 및 제휴 호텔 연동</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 4-Step Workflow -->
+        <div class="process-box">
+          <div class="process-header">
+            <h3>1:1 맞춤 수배 및 발권 진행 절차</h3>
+            <p>불필요한 전화 대기 없이 카카오톡·이메일·직통전화로 빠르고 정확하게 진행됩니다.</p>
+          </div>
+          <div class="process-steps">
+            <div class="step-item">
+              <span class="step-badge">STEP 01</span>
+              <h4>일정 및 조건 접수</h4>
+              <p>출·귀국일, 목적지, 인원, 좌석 등급 및 희망 예산 공유</p>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">STEP 02</span>
+              <h4>최적 항공·숙소 제안</h4>
+              <p>항공사별 결합 운임·호텔 비교 견적 및 요금 규정 안내</p>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">STEP 03</span>
+              <h4>여권 확인 및 확정 발권</h4>
+              <p>여권 영문명·만료일 대조 후 발권 및 E-Ticket·바우처 발송</p>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">STEP 04</span>
+              <h4>출국 지원 및 사후 관리</h4>
+              <p>스케줄 변동 안내, 정산 인보이스 발행 및 후속 일정 케어</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Partner Channels Hub -->
+    <section class="section section-alt" id="channels">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ONLINE PARTNER HUB</span>
+          <h2 class="section-title">도착도시 1일투어 &amp; 글로벌 호텔 바로가기</h2>
+          <p class="section-subtitle">
+            자유여행 및 개별 출장 고객님께서 온라인으로 즉시 비교·예약하실 수 있는 공식 운영 스토어 및 제휴 채널입니다.
+          </p>
+        </div>
+
+        <div class="channels-grid">
+          <div class="channel-card featured">
+            <div class="channel-tag">공식 네이버 스마트스토어</div>
+            <h3>도착도시 1일투어 한눈에 비교</h3>
+            <p>
+              자회사 <strong>(주)브랜드투어</strong> 공식 스마트스토어를 통해 전 세계 주요 도착도시의 엄선된 1일 여행상품과 현지 투어를 온라인으로 편리하게 확인하고 예약하실 수 있습니다.
+            </p>
+            <a href="https://smartstore.naver.com/brandtour" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>도착도시 1일투어 보러가기</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-tag">글로벌 호텔 제휴 채널</div>
+            <h3>지역별 추천 호텔 실시간 특가</h3>
+            <p>
+              아고다(Agoda) 공식 제휴 페이지를 통해 전 세계 출장지 비즈니스 호텔과 인기 리조트의 실시간 할인 요금을 확인하고 즉시 예약하세요.
+            </p>
+            <a href="https://www.agoda.com/ko-kr/?pcs=1&amp;cid=1837203&amp;hl=ko" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>추천 호텔 특가 확인하기</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-tag">전담 매니저 수배</div>
+            <h3>실시간 할인 항공권 맞춤 조회</h3>
+            <p>
+              개인·법인 출장 항공권, 다구간 여정, 단체석 및 호텔 패키지 결합 견적은 탑항공 발권 데스크에서 가장 유리한 조건으로 직접 수배해 드립니다.
+            </p>
+            <a href="#contact" class="btn btn-secondary">
+              <span>맞춤 항공권 조회 신청</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inbound Korean Cultural Experience -->
+    <section class="section" id="inbound">
+      <div class="container">
+        <div class="inbound-card">
+          <div class="inbound-media">
+            <img src="assets/minhwa.jpg" alt="서울 한국 전통 민화 그리기 체험 클래스 풍경" width="960" height="720" loading="lazy" />
+            <span class="inbound-badge">INBOUND CULTURAL PROGRAM · SEOUL</span>
+          </div>
+          <div class="inbound-content">
+            <span class="section-kicker">K-CULTURE EXPERIENCE</span>
+            <h2>[서울] 이야기가 있는 한국 전통 민화 그리기</h2>
+            <p class="inbound-en-title">Korean Traditional Minhwa Folk Painting Experience in Seoul</p>
+            <p class="inbound-desc">
+              해외 방문객과 외국인 VIP 게스트를 위해 (주)탑항공이 직접 공급·운영하는 서울 전통문화 예술 체험 프로그램입니다. 조선시대 민화 속에 담긴 길상(吉祥)의 이야기를 배우고, 전통 한지와 분채 안료로 나만의 민화 작품을 완성합니다.
+            </p>
+            <p class="inbound-en-desc">
+              Discover the stories and symbolism behind traditional Korean folk art (Minhwa). Guided step-by-step in a serene Seoul studio, guests paint their own artwork on authentic Korean mulberry paper (Hanji) to keep as a meaningful souvenir.
+            </p>
+
+            <div class="inbound-specs">
+              <div class="spec-box">
+                <span class="spec-label">운영 스케줄 · Daily Sessions</span>
+                <strong>매일 10:00 / 14:00 (사전 예약제)</strong>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">기준 참가비 · Retail Rate</span>
+                <strong>1인 85,000원 (재료비 일체 포함)</strong>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">글로벌 예약처 · Global Partners</span>
+                <strong>Klook · Creatrip · Seoul Pass 공식 입점</strong>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">단체·VIP 문의 · Private Group</span>
+                <strong>기업 외국인 초청·인바운드 단체 별도 조율</strong>
+              </div>
+            </div>
+
+            <div class="inbound-actions">
+              <a href="#contact" class="btn btn-primary" data-preset-type="한국 전통 민화 체험(단체/제휴)">단체·제휴 예약 문의하기</a>
+              <a href="mailto:admin@topusatour.com?subject=%5BMinhwa%20Experience%20Inquiry%5D%20Group%20or%20Booking%20Request" class="btn btn-secondary">English Email Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us & Official Registration -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-intro">
+            <span class="section-kicker">ABOUT TOP TRAVEL INC.</span>
+            <h2 class="section-title">정직한 가격과 검증된 전문성,<br />(주)탑항공을 소개합니다</h2>
+            <p>
+              2012년 7월 설립된 <strong>(주)탑항공(TOP TRAVEL INC.)</strong>은 「관광진흥법」에 따라 서울특별시 종로구청에 정식 등록된 <strong>종합여행업(제 2016-000056호)</strong> 법인이며, 한국여행업협회 영업보증보험(5,000만 원)에 가입된 안전한 여행사입니다.
+            </p>
+            <p>
+              설립 이래 국내외 유수 기업, 대학교, 의료기관, 협회·단체의 해외출장 및 인센티브 연수를 성공적으로 수행해 왔으며, 자회사 <strong>(주)브랜드투어</strong>와 함께 아웃바운드 맞춤 여행부터 인바운드 한국 전통문화 체험까지 폭넓은 트래블 서비스를 제공하고 있습니다.
+            </p>
+
+            <div class="strength-pills">
+              <span>종합여행업 정식 등록 법인</span>
+              <span>영업보증보험 5,000만 원 가입</span>
+              <span>현지 직영·검증 네트워크</span>
+              <span>전담 매니저 책임 케어</span>
+            </div>
+          </div>
+
+          <div class="about-table-card">
+            <h3>기업 일반 현황 (Official Profile)</h3>
+            <dl class="profile-dl">
+              <div class="dl-row">
+                <dt>상호 (법인명)</dt>
+                <dd>(주)탑항공 <span class="sub-en">(TOP TRAVEL INC.)</span></dd>
+              </div>
+              <div class="dl-row">
+                <dt>대표이사</dt>
+                <dd>윤가람 (Chris Youn)</dd>
+              </div>
+              <div class="dl-row">
+                <dt>설립일</dt>
+                <dd>2012년 7월 1일</dd>
+              </div>
+              <div class="dl-row">
+                <dt>등록 업종</dt>
+                <dd>종합여행업 (등록번호 제 2016-000056호 · 서울특별시 종로구청)</dd>
+              </div>
+              <div class="dl-row">
+                <dt>사업자 / 법인번호</dt>
+                <dd>101-86-73061 / 110111-4897900</dd>
+              </div>
+              <div class="dl-row">
+                <dt>영업보증보험</dt>
+                <dd>금 50,000,000원 가입 (피보험자: 한국여행업협회)</dd>
+              </div>
+              <div class="dl-row">
+                <dt>본사 소재지</dt>
+                <dd>서울특별시 종로구 삼봉로 81, 두산위브파빌리온 1036호 (수송동)</dd>
+              </div>
+              <div class="dl-row">
+                <dt>대표 연락처</dt>
+                <dd>대표 1599-0122 · 직통 02-737-4777 · 이메일 admin@topusatour.com</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticketing Policy & Pre-Departure Checklist -->
+    <section class="section" id="policy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CUSTOMER GUIDE &amp; POLICY</span>
+          <h2 class="section-title">출국 전 필수 확인사항 및 변경·환불 안내</h2>
+          <p class="section-subtitle">
+            원활한 탑승 수속과 안전한 출장을 위해 발권 전·후 아래 사항을 반드시 확인해 주시기 바랍니다.
+          </p>
+        </div>
+
+        <div class="policy-grid">
+          <div class="checklist-card">
+            <h3>항공권 발권 및 출국 전 필수 체크리스트</h3>
+            <ul class="policy-list">
+              <li>
+                <strong>여권 잔여 유효기간 최소 6개월 이상</strong>
+                <span>출발일 및 귀국일 기준 여권 만료일이 최소 6개월 이상 남아 있어야 합니다.</span>
+              </li>
+              <li>
+                <strong>여권상 영문 성명 · 성별 완벽 일치</strong>
+                <span>항공권의 영문 스펠링과 성별이 여권과 단 한 글자라도 다를 경우 탑승이 불가하며, 발권 후 영문 변경은 불가합니다.</span>
+              </li>
+              <li>
+                <strong>경유지 및 목적지 비자(ESTA 등) 사전 구비</strong>
+                <span>미국(ESTA), 캐나다(eTA), 호주 등 각 국가 및 경유지의 입국 허가·비자 요건을 출국 전 별도로 확인하셔야 합니다.</span>
+              </li>
+              <li>
+                <strong>항공사 사전 스케줄 재확인</strong>
+                <span>항공사 사정에 의해 사전 예고 없이 운항 시각·기종이 변경될 수 있으므로 출발 72시간 전 스케줄을 재확인해 주세요.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="accordion-group" id="faqAccordion">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1">
+                <span>항공권 및 호텔 변경·환불 접수 가능 시간은 언제인가요?</span>
+                <span class="acc-icon" aria-hidden="true">−</span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <p>
+                  변경 및 환불 접수는 <strong>평일(월~금) 09:00 ~ 17:00</strong> 내에만 유선(1599-0122 / 02-737-4777)으로 가능합니다. 평일 오후 17시 이후 및 주말·공휴일은 항공사 승인업무 종료로 인해 접수가 불가하며, 모든 변경·취소 처리는 <strong>한국시간 기준 출발 3시간 전까지(영업시간 이내)</strong> 완료되어야 합니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>예약 변경 및 환불 수수료는 어떻게 적용되나요?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+                <p>
+                  항공권 변경·환불 시 항공사 운임 규정에 따른 위약금(또는 재발행 수수료 + 운임·택스 차액) 외에 여행사 취급 수수료가 별도로 적용될 수 있습니다. 특히 출발 3시간 전까지 취소 없이 탑승하지 않는 <strong>노쇼(No-Show)</strong> 발생 시 별도의 항공사 페널티가 부과되며 잔여 여정이 자동 취소될 수 있으니 유의해 주세요.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>법인 출장용 인보이스 및 세금계산서 발행이 가능한가요?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+                <p>
+                  네, 기업 및 기관 제출용 국문·영문 인보이스(Invoice) 및 전자항공권 발행확인서(E-Ticket Receipt)를 신속하게 제공해 드립니다. 세금계산서 발행 조건 및 TASF(발권대행수수료) 처리 기준은 견적 안내 시 상품 특성에 맞춰 상세히 안내해 드립니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>기존 홈페이지에서 예약했던 내역은 어떻게 확인하나요?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+                <p>
+                  기존 온라인 예약 건의 일정 확인, 여정 변경 또는 영수증 재발급이 필요하신 고객님께서는 대표번호 <strong>1599-0122</strong>(또는 직통 <strong>02-737-4777</strong>)나 이메일(<strong>admin@topusatour.com</strong>)로 탑승객 성함과 출발일을 알려주시면 전담 직원이 즉시 확인해 드립니다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry & Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info-col">
+            <span class="section-kicker">CONTACT &amp; INQUIRY</span>
+            <h2 class="section-title">맞춤 견적 · 발권 상담 문의</h2>
+            <p class="contact-lead">
+              출장 일정이나 희망 항공편·투어 내용을 남겨주시면 담당 매니저가 확인 후 신속하게 연락드립니다. 급하신 발권·변경 건은 대표전화로 연락해 주세요.
+            </p>
+
+            <div class="direct-contact-cards">
+              <div class="dc-card">
+                <span class="dc-label">고객센터 대표번호</span>
+                <a href="tel:1599-0122" class="dc-value">1599-0122</a>
+                <span class="dc-sub">직통번호: <a href="tel:02-737-4777">02-737-4777</a></span>
+              </div>
+              <div class="dc-card">
+                <span class="dc-label">공식 이메일 접수</span>
+                <div class="dc-email-row">
+                  <a href="mailto:admin@topusatour.com" class="dc-value dc-email">admin@topusatour.com</a>
+                  <button type="button" class="copy-chip" id="copyEmailBtn" data-copy="admin@topusatour.com">복사</button>
+                </div>
+                <span class="dc-sub">평일 09:00 ~ 17:00 (토·일·공휴일 휴무)</span>
+              </div>
+            </div>
+
+            <div class="location-card">
+              <h3>오시는 길 (Head Office)</h3>
+              <p class="addr-ko">서울특별시 종로구 삼봉로 81, 두산위브파빌리온 1036호 (수송동)</p>
+              <p class="addr-en">#1036, 81, Sambong-ro, Jongno-gu, Seoul, Republic of Korea</p>
+              <p class="addr-guide">지하철 5호선 광화문역 2번 출구 / 1호선 종각역 1번 출구 도보 5분 (종로구청 인근)</p>
+              <div class="map-links">
+                <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EB%B4%89%EB%A1%9C%2081" target="_blank" rel="noopener noreferrer" class="btn btn-map">네이버 지도로 보기 ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EC%A2%85%EB%A1%9C%EA%B5%AC+%EC%82%BC%EB%B4%89%EB%A1%9C+81+%EB%91%90%EC%82%B0%EC%9C%84%EB%B8%8C%ED%8C%8C%EB%B9%8C%EB%A6%AC%EC%98%A8" target="_blank" rel="noopener noreferrer" class="btn btn-map">Google 지도로 보기 ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-col">
+            <form class="inquiry-form" id="inquiryForm" novalidate>
+              <h3>빠른 견적 · 발권 요청서 작성</h3>
+              <p class="form-helper">아래 항목을 작성하신 뒤 <strong>이메일 앱으로 발송</strong>하거나 <strong>내용을 복사</strong>해 전달하실 수 있습니다.</p>
+
+              <div class="form-row">
+                <label for="inqType">문의 유형 <span class="req">*</span></label>
+                <select id="inqType" name="inqType" required>
+                  <option value="법인·단체 출장 및 인센티브 문의">법인·단체 출장 및 인센티브 문의</option>
+                  <option value="맞춤 항공권 발권 문의">맞춤 항공권 발권 문의</option>
+                  <option value="호텔 · 현지투어 수배 문의">호텔 · 현지투어 수배 문의</option>
+                  <option value="한국 전통 민화 체험(단체/제휴)">한국 전통 민화 체험 (단체/제휴)</option>
+                  <option value="기존 예약 확인 · 변경 · 기타 문의">기존 예약 확인 · 변경 · 기타 문의</option>
+                </select>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-row">
+                  <label for="inqName">성함 / 기업(단체)명 <span class="req">*</span></label>
+                  <input type="text" id="inqName" name="inqName" placeholder="예: 홍길동 / (주)한국기업" required />
+                </div>
+                <div class="form-row">
+                  <label for="inqPhone">연락처 (휴대전화 또는 내선) <span class="req">*</span></label>
+                  <input type="tel" id="inqPhone" name="inqPhone" placeholder="예: 010-0000-0000" required />
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-row">
+                  <label for="inqSchedule">출발 ~ 귀국 예정일</label>
+                  <input type="text" id="inqSchedule" name="inqSchedule" placeholder="예: 2027.03.10 ~ 03.15 (미정 가능)" />
+                </div>
+                <div class="form-row">
+                  <label for="inqPax">예상 인원 / 희망 좌석등급</label>
+                  <input type="text" id="inqPax" name="inqPax" placeholder="예: 성인 4명 / 비즈니스석" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="inqDetail">희망 여정 (목적지) 및 상세 요청사항 <span class="req">*</span></label>
+                <textarea id="inqDetail" name="inqDetail" rows="4" placeholder="출발지/목적지, 선호 항공사, 호텔 포함 여부, 세금계산서/영문 인보이스 필요 여부 등을 자유롭게 적어주세요." required></textarea>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary full-width" id="sendEmailBtn">
+                  이메일로 견적 문의 보내기
+                </button>
+                <button type="button" class="btn btn-secondary full-width" id="copyFormBtn">
+                  문의 내용 텍스트 복사하기
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Legal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo-white.png" alt="(주)탑항공 로고" width="148" height="50" loading="lazy" />
+          <p>기업·단체 출장, 인센티브 투어, 맞춤 항공권 및 글로벌 문화체험 파트너</p>
+        </div>
+        <div class="footer-quick-links">
+          <a href="#services">사업영역</a>
+          <a href="#channels">1일투어·호텔</a>
+          <a href="#inbound">민화체험</a>
+          <a href="#about">회사소개</a>
+          <a href="#policy">이용·환불규정</a>
+          <a href="#contact">고객센터</a>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>
+          <span><strong>상호명:</strong> (주)탑항공 (TOP TRAVEL INC.)</span>
+          <span class="sep">|</span>
+          <span><strong>대표이사:</strong> 윤가람</span>
+          <span class="sep">|</span>
+          <span><strong>사업자등록번호:</strong> 101-86-73061</span>
+          <span class="sep">|</span>
+          <span><strong>법인등록번호:</strong> 110111-4897900</span>
+        </p>
+        <p>
+          <span><strong>관광사업자 등록번호:</strong> 종합여행업 제 2016-000056호 (서울특별시 종로구청)</span>
+          <span class="sep">|</span>
+          <span><strong>영업보증보험:</strong> 5,000만 원 가입 (한국여행업협회)</span>
+        </p>
+        <p>
+          <span><strong>주소:</strong> 서울특별시 종로구 삼봉로 81, 두산위브파빌리온 1036호 (수송동)</span>
+          <span class="sep">|</span>
+          <span><strong>대표전화:</strong> 1599-0122 (직통 02-737-4777)</span>
+          <span class="sep">|</span>
+          <span><strong>이메일:</strong> admin@topusatour.com</span>
+        </p>
+        <p class="footer-disclaimer">
+          ※ 부득이한 사정에 의해 확정된 여행일정이 변경되는 경우 여행자의 사전 동의를 받습니다. 항공권 및 호텔 숙박권 등 개별 수배 상품은 각 항공사 및 숙박시설의 취소·환불 약관이 우선 적용됩니다.
+        </p>
+        <p class="footer-copy">© (주)탑항공 TOP TRAVEL INC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
